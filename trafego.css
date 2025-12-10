@@ -1,0 +1,31 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url("initiald.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: rgb(255, 255, 255);
+}
+.container { 
+    border: 2px solid black;
+    border-radius: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60vh;
+    background-color: rgb(6, 87, 194);
+}
+.pergunta {
+    border: 0px solid black;
+    border-radius: 5px;
+    background-color: rgb(27, 118, 255);
+    padding: 0.9vh;
+}
+.resultado {
+    border: 0px solid black;
+    border-radius: 5px;
+    background-color: rgb(27, 118, 255);
+}
